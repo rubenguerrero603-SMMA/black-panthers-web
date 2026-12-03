@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Team Black Panthers · Almendralejo</title>
+<meta name="description" content="Team Black Panthers, Almendralejo. Muay Thai, Kickboxing, K-1 y MMA para niños, principiantes y competidores. 5,0 en Google. Reserva tu clase de prueba gratis.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: duro pero acogedor; el equipo de campeones que te abre la puerta aunque no hayas peleado nunca.
+   IDEA: el cartel y la entrada de una velada de combate: la clase gratis es tu entrada al ring.
+   PICTURE: saco de boxeo colgado con las marcas de zarpa de la pantera, balanceándose.
+   COLOUR and TYPE: negro, hueso y azul ultramar de esquina azul; Big Shoulders Display + IBM Plex Sans.
+   LAYOUT: hero cartel, tres puertas, entrada gratis, Fight Night, horario, preguntas, reserva. */
+:root{color-scheme:light dark;
+--bg:light-dark(#f1ede6,#0b0b0d);--paper:light-dark(#ffffff,#151518);--ink:light-dark(#0b0b0d,#f1ede6);--mut:light-dark(#55524d,#a8a39b);
+--line:light-dark(#dcd6cc,#2a2a2e);--blue:#3a3aff;--blue2:light-dark(#2a2ae0,#7d7dff);--black:#0b0b0d;--bone:#f1ede6}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:74px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{font-family:"Big Shoulders Display",Impact,sans-serif;font-weight:900;line-height:.95;text-transform:uppercase;text-wrap:balance;margin:0 0 .4em;letter-spacing:.005em;overflow-wrap:break-word;hyphens:auto}
+h1{font-size:clamp(60px,10vw,132px)}h2{font-size:clamp(42px,5.6vw,72px)}h3{font-size:30px}
+p{margin:0 0 1em}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(52px,6vw,100px) max(5vw,16px)}
+.lead{font-size:clamp(17px,1.6vw,20px);color:var(--mut);max-width:60ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:54px;padding:0 26px;border-radius:4px;font:700 16px "IBM Plex Sans",sans-serif;text-decoration:none;border:0;cursor:pointer;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #7d7dff;outline-offset:3px}
+.blue{background:var(--blue);color:#fff}
+.bone{background:var(--bone);color:var(--black)}
+.line{background:transparent;color:inherit;border:2px solid currentColor}
+nav{position:sticky;top:0;z-index:20;background:#0b0b0df2;color:var(--bone);backdrop-filter:blur(10px);border-bottom:1px solid #ffffff14}
+nav .wrap{display:flex;align-items:center;gap:22px;padding:10px max(5vw,16px)}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;font:900 24px/1 "Big Shoulders Display",sans-serif;text-transform:uppercase;white-space:nowrap;margin-right:auto}
+.links{display:flex;gap:22px;font-weight:600;font-size:15px}
+.links a{text-decoration:none;color:#a8a39b;white-space:nowrap}.links a:hover{color:#fff}
+nav .btn{min-height:44px;padding:0 18px;font-size:15px;flex:none}
+.hero{background:var(--black);color:var(--bone);overflow:hidden;padding-bottom:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(20px,4vw,56px);align-items:end}
+.hero .lead{color:#c9c3b9}
+.kick{font:700 15px "IBM Plex Sans",sans-serif;color:#9d9dff;margin-bottom:14px}
+.hero h1 span{color:var(--blue2);display:block}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 28px}
+.chip{border:1px solid #ffffff2a;border-radius:4px;padding:8px 14px;font-size:14.5px;font-weight:600;color:#e4dfd6}
+.chip b{color:#fff}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:clamp(40px,6vw,80px)}
+.fig{position:relative;min-height:520px;align-self:stretch}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.doors{background:var(--bg)}
+.tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:28px}
+.tabs button{min-height:72px;border:2px solid var(--line);background:var(--paper);color:var(--ink);border-radius:6px;cursor:pointer;text-align:left;padding:12px 18px;font:600 15px "IBM Plex Sans",sans-serif}
+.tabs button b{display:block;font:900 26px/1 "Big Shoulders Display",sans-serif;text-transform:uppercase;margin-bottom:4px}
+.tabs button[aria-selected=true]{background:var(--black);color:var(--bone);border-color:var(--black)}
+.tabs button[aria-selected=true] span{color:#9d9dff}
+.panel{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(20px,4vw,56px);background:var(--paper);border:2px solid var(--line);border-top:0;border-radius:0 0 6px 6px;padding:clamp(22px,3vw,40px);margin-top:-2px}
+.panel h3{font-size:clamp(34px,4vw,50px)}
+.panel p{color:var(--mut)}
+.panel ul{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.panel li{display:grid;grid-template-columns:28px 1fr;gap:12px;font-size:16.5px}
+.panel li i{width:28px;height:28px;border-radius:4px;background:var(--blue);color:#fff;display:grid;place-items:center;font-style:normal;font-weight:700;font-size:14px}
+.offer{background:var(--blue);color:#fff}
+.offer .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
+.offer .lead{color:#dcdcff}
+.ticket{background:var(--bone);color:var(--black);border-radius:10px;display:grid;grid-template-columns:minmax(0,1fr) 120px;overflow:hidden;box-shadow:0 30px 60px -30px #00000099;transform:rotate(-2deg)}
+.ticket .m{padding:26px 28px;border-right:3px dashed #0b0b0d44}
+.ticket .k{font-size:13px;font-weight:700;color:#55524d}
+.ticket h3{font-size:clamp(36px,4.4vw,56px);margin:.15em 0 .2em}
+.ticket .row{display:flex;gap:22px;flex-wrap:wrap;font-size:14.5px;margin-top:14px}
+.ticket .row b{display:block;font-size:13px;color:#55524d;font-weight:600}
+.ticket .s{display:grid;place-items:center;background:var(--black);color:var(--bone);text-align:center;padding:16px 8px}
+.ticket .s b{font:900 46px/1 "Big Shoulders Display",sans-serif;display:block}
+.ticket .s span{font-size:12.5px;font-weight:600}
+.gl{list-style:none;padding:0;margin:20px 0 26px;display:grid;gap:10px}
+.gl li{padding-left:26px;position:relative}
+.gl li::before{content:"";position:absolute;left:0;top:8px;width:12px;height:12px;background:var(--bone);border-radius:2px}
+.note{font-size:13px;color:var(--mut);margin-top:22px}
+.offer .note{color:#cfcfff}
+.fn{background:var(--black);color:var(--bone)}
+.fn .lead{color:#c9c3b9}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;margin:34px 0;background:#ffffff1a;border:2px solid #ffffff1a}
+.stats div{background:var(--black);padding:24px}
+.stats b{display:block;font:900 clamp(54px,7vw,88px)/.9 "Big Shoulders Display",sans-serif;color:#9d9dff}
+.stats span{color:#c9c3b9;font-size:15.5px}
+.fg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:14px}
+.fc{border:2px solid #ffffff22;border-radius:6px;padding:24px;display:flex;flex-direction:column;gap:10px}
+.fc p{color:#c9c3b9;margin:0;font-size:16px}
+.fc .btn{margin-top:auto;align-self:flex-start;min-height:46px;font-size:15px}
+.sched h2{font-size:clamp(38px,4.6vw,60px)}.sched .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hl{list-style:none;padding:0;margin:0}
+.hl li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:baseline;padding:16px 0;border-bottom:2px solid var(--line)}
+.hl b{font-size:19px}.hl span{font:900 clamp(30px,3.6vw,44px)/1 "Big Shoulders Display",sans-serif;white-space:nowrap}
+.hl .off span{color:var(--mut);font-size:24px}
+.trust{background:var(--paper)}
+.tg{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px);align-items:center}
+.score{display:flex;align-items:center;gap:20px;flex-wrap:wrap}.score>div{flex:1 1 180px}
+.score b{flex:none;font:900 clamp(96px,12vw,150px)/.85 "Big Shoulders Display",sans-serif}
+.score span{color:var(--mut)}.score i{display:block;color:var(--blue2);font-style:normal;letter-spacing:3px;font-size:22px}
+.vals{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px}
+.vals div{border:2px solid var(--line);border-radius:6px;padding:18px}
+.vals b{display:block;font:900 24px/1.05 "Big Shoulders Display",sans-serif;text-transform:uppercase;margin-bottom:4px}
+.vals span{font-size:15px;color:var(--mut)}
+.faq{max-width:880px}
+details{border-bottom:2px solid var(--line)}
+summary{cursor:pointer;font:900 26px/1.1 "Big Shoulders Display",sans-serif;text-transform:uppercase;padding:18px 0;list-style:none;display:flex;justify-content:space-between;gap:16px;min-height:44px}
+summary::after{content:"+";color:var(--blue2)}details[open] summary::after{content:"–"}
+details p{color:var(--mut)}
+.join{background:var(--black);color:var(--bone)}
+.join .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:start}
+.join .lead{color:#c9c3b9}
+.join dl{display:grid;grid-template-columns:auto 1fr;gap:10px 18px;margin:22px 0}
+.join dt{font-weight:700}.join dd{margin:0;color:#c9c3b9;overflow-wrap:anywhere}
+form{background:var(--paper);color:var(--ink);border-radius:8px;padding:clamp(20px,3vw,32px);display:grid;gap:14px}
+form h3{margin:0}
+label{font-weight:700;font-size:15px;display:grid;gap:6px}
+input,select{font:16px "IBM Plex Sans",sans-serif;min-height:50px;padding:0 14px;border:2px solid var(--line);border-radius:4px;background:var(--bg);color:var(--ink);width:100%}
+.okm{display:none;background:var(--bg);border-radius:6px;padding:16px}
+footer{background:#050506;color:#8f8a82;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px}
+footer a{color:#fff}
+.mbar{display:none}
+@media(max-width:1100px){.links{display:none}}
+@media(max-width:900px){.hero .wrap,.panel,.offer .wrap,.sched .wrap,.tg,.join .wrap{grid-template-columns:minmax(0,1fr)}.fig{min-height:360px}.ctas{margin-bottom:10px}.ticket{transform:none}}
+@media(max-width:600px){nav .btn{display:none}.tabs{grid-template-columns:minmax(0,1fr)}.tabs button{min-height:60px}.stats{grid-template-columns:minmax(0,1fr)}.ticket{grid-template-columns:minmax(0,1fr) 92px}.ticket .s b{font-size:36px}
+ .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#0b0b0d}
+ .mbar .btn{flex:1;min-height:48px;padding:0 10px;font-size:15px}body{padding-bottom:72px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="logo" href="#inicio"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="6" fill="#3a3aff"/><path d="M11 30 L19 9 M18 31 L25 11 M25 31 L31 13" stroke="#f1ede6" stroke-width="3.4" stroke-linecap="round"/></svg>Team Black Panthers</a>
+  <div class="links"><a href="#puertas">Clases</a><a href="#prueba">Clase gratis</a><a href="#fight-night">Fight Night</a><a href="#horario">Horario</a><a href="#reserva">Contacto</a></div>
+  <a class="btn blue" href="#reserva">Clase de prueba gratis</a>
+</div></nav>
+
+<header class="band hero" id="inicio"><div class="wrap">
+  <div>
+    <div class="kick">Muay Thai · Kickboxing · K-1 · MMA · Almendralejo</div>
+    <h1>Nacidos para luchar.<span>Abiertos a todos.</span></h1>
+    <p class="lead">El equipo de los campeones de Almendralejo también es para ti, aunque no hayas dado un golpe en tu vida. Niños, principiantes y competidores, cada uno a su nivel, con entrenadores titulados.</p>
+    <div class="chips"><span class="chip"><b>5,0</b> en Google</span><span class="chip"><b>+600</b> personas en la Fight Night</span><span class="chip">Para todas las edades</span></div>
+    <div class="ctas"><a class="btn blue" href="#reserva">Reserva tu clase gratis</a><a class="btn line" href="#puertas">¿Qué clase es para mí?</a></div>
+  </div>
+  <div class="fig" aria-label="Saco de boxeo con marcas de zarpa de pantera">
+    <svg id="bag" viewBox="0 0 420 560" preserveAspectRatio="xMidYMax meet"></svg>
+  </div>
+</div></header>
+
+<section class="band doors" id="puertas"><div class="wrap">
+  <h2>Elige tu puerta.</h2>
+  <p class="lead">Mismo equipo, tres caminos. Dinos quién eres y te contamos cómo empezar.</p>
+  <div class="tabs" role="tablist" aria-label="Tipo de alumno">
+    <button type="button" role="tab" id="t0" aria-controls="pn" aria-selected="true" data-i="0"><b>Niños y jóvenes</b><span>Para padres</span></button>
+    <button type="button" role="tab" id="t1" aria-controls="pn" aria-selected="false" data-i="1"><b>Empiezo de cero</b><span>Ponte en forma</span></button>
+    <button type="button" role="tab" id="t2" aria-controls="pn" aria-selected="false" data-i="2"><b>Competición</b><span>Quiero pelear</span></button>
+  </div>
+  <div class="panel" id="pn" role="tabpanel" aria-labelledby="t0">
+    <div><h3 id="pT"></h3><p id="pP"></p><a class="btn blue" id="pB" href="#reserva"></a></div>
+    <ul id="pL"></ul>
+  </div>
+</div></section>
+
+<section class="band offer" id="prueba"><div class="wrap">
+  <div class="ticket" role="img" aria-label="Entrada para una clase de prueba gratis">
+    <div class="m">
+      <div class="k">Team Black Panthers presenta</div>
+      <h3>Tu primera clase</h3>
+      <div>Muay Thai · Kickboxing · K-1 · MMA</div>
+      <div class="row"><div><b>Lugar</b>Ciudad Deportiva, Almendralejo</div><div><b>Nivel</b>El tuyo</div><div><b>Trae</b>Ropa cómoda y agua</div></div>
+    </div>
+    <div class="s"><div><b>0 €</b><span>Entrada<br>gratis</span></div></div>
+  </div>
+  <div>
+    <h2>Tu entrada al ring es gratis.</h2>
+    <p class="lead">Ven a una clase de prueba, entrena con el equipo y decide después. Si traes a tu hijo o hija, su primera semana es gratis.</p>
+    <ul class="gl">
+      <li>Sin compromiso y sin pagar nada</li>
+      <li>Te dejamos guantes y vendas para la primera clase</li>
+      <li>Nadie te obliga a hacer sparring: tú decides cuándo</li>
+    </ul>
+    <a class="btn bone" href="#reserva">Quiero mi clase gratis</a>
+    <p class="note">Propuesta de diseño: condiciones de la clase gratis, semana gratis infantil y material prestado pendientes de validar con el club.</p>
+  </div>
+</div></section>
+
+<section class="band fn" id="fight-night"><div class="wrap">
+  <h2>Black Panthers Fight Night.</h2>
+  <p class="lead">El 24 de octubre de 2026 convertimos la Caseta Municipal del Recinto Ferial en sede nacional e internacional de los deportes de contacto. Jóvenes promesas, amateurs y profesionales en la misma noche.</p>
+  <div class="stats">
+    <div><b>+600</b><span>personas en el público</span></div>
+    <div><b>+25</b><span>combates de kickboxing, K-1, muay thai y MMA</span></div>
+    <div><b>1</b><span>campeón nacional de MMA coronado en Almendralejo</span></div>
+  </div>
+  <div class="fg">
+    <div class="fc"><h3>Quiero combatir</h3><p>Entra en el equipo de competición y prepárate para subir al ring en la próxima edición.</p><a class="btn blue" href="#reserva" data-door="2">Hablar con el entrenador</a></div>
+    <div class="fc"><h3>Quiero ir a verla</h3><p>Avísame cuando salgan las entradas de la próxima Fight Night.</p><a class="btn line" href="https://wa.me/34639517436?text=Hola%2C%20av%C3%ADsame%20cuando%20salgan%20las%20entradas%20de%20la%20pr%C3%B3xima%20Fight%20Night" target="_blank" rel="noopener">Avisarme por WhatsApp</a></div>
+    <div class="fc"><h3>Quiero patrocinar</h3><p>Pon tu negocio delante de cientos de personas de Almendralejo y la comarca.</p><a class="btn line" href="https://wa.me/34639517436?text=Hola%2C%20me%20interesa%20patrocinar%20la%20pr%C3%B3xima%20Black%20Panthers%20Fight%20Night" target="_blank" rel="noopener">Información de patrocinio</a></div>
+  </div>
+</div></section>
+
+<section class="band trust"><div class="wrap tg">
+  <div class="score"><b>5,0</b><div><i>★★★★★</i><span>Valoración en Google, con más de 50 opiniones de alumnos</span></div></div>
+  <div class="vals">
+    <div><b>Entrenadores titulados</b><span>Lo que más destacan los alumnos en sus reseñas.</span></div>
+    <div><b>Gran centro de entrenamiento</b><span>Espacio y material para entrenar de verdad.</span></div>
+    <div><b>Todas las edades</b><span>Desde los más pequeños hasta competidores.</span></div>
+    <div><b>Clases colectivas e individuales</b><span>En grupo o con atención uno a uno.</span></div>
+  </div>
+</div></section>
+
+<section class="band sched" id="horario"><div class="wrap">
+  <div><h2>Horario de entrenamiento.</h2><p class="lead">Entrena por la tarde, al salir de trabajar o del colegio. Escríbenos y te decimos en qué grupo encajas.</p></div>
+  <ul class="hl">
+    <li><b>Lunes</b><span>19:00 – 21:30</span></li>
+    <li><b>Miércoles</b><span>19:00 – 21:30</span></li>
+    <li><b>Viernes</b><span>19:00 – 21:00</span></li>
+    <li class="off"><b>Martes, jueves y fin de semana</b><span>Consultar</span></li>
+  </ul>
+</div></section>
+
+<section class="band"><div class="wrap faq">
+  <h2>Preguntas antes de tu primera clase</h2>
+  <div id="faq"></div>
+</div></section>
+
+<section class="band join" id="reserva"><div class="wrap">
+  <div>
+    <h2>Reserva tu clase gratis.</h2>
+    <p class="lead">Déjanos tus datos y te escribimos para darte día y hora. Sin compromiso.</p>
+    <dl>
+      <dt>Dónde</dt><dd>Calle Ciudad Deportiva 2, 10 · 06200 Almendralejo</dd>
+      <dt>WhatsApp</dt><dd><a href="https://wa.me/34639517436" target="_blank" rel="noopener">639 51 74 36</a></dd>
+      <dt>Email</dt><dd>teamblackpanthers94@gmail.com</dd>
+      <dt>Instagram</dt><dd><a href="https://instagram.com/teamblackpanthers_" target="_blank" rel="noopener">@teamblackpanthers_</a></dd>
+    </dl>
+    <a class="btn line" href="https://www.google.com/maps/search/?api=1&query=Team+Black+Panthers+Almendralejo" target="_blank" rel="noopener">Cómo llegar</a>
+  </div>
+  <form id="f" novalidate>
+    <h3>Tu clase de prueba</h3>
+    <label for="nm">Nombre<input id="nm" autocomplete="name" required></label>
+    <label for="tf">Teléfono<input id="tf" type="tel" inputmode="tel" autocomplete="tel" required></label>
+    <label for="wh">¿Para quién es?<select id="wh"><option>Para mi hijo o hija</option><option>Para mí, empiezo de cero</option><option>Para mí, quiero competir</option></select></label>
+    <label for="ds">Disciplina<select id="ds"><option>No lo sé, aconsejadme</option><option>Muay Thai</option><option>Kickboxing / K-1</option><option>MMA</option></select></label>
+    <button class="btn blue" type="submit">Reservar mi clase gratis</button>
+    <p id="err" role="alert" style="margin:0;color:#d4002f;font-size:15px"></p>
+    <div class="okm" id="ok" role="status"><b>¡Bienvenido al equipo! Último paso.</b><p style="margin:.4em 0 .8em;color:var(--mut)">Pulsa para enviarnos tu reserva por WhatsApp y te confirmamos el día.</p><a class="btn blue" id="wa" href="#" target="_blank" rel="noopener">Enviar por WhatsApp</a></div>
+    <p style="font-size:13px;color:var(--mut);margin:0">Usaremos tus datos solo para organizar tu clase de prueba.</p>
+  </form>
+</div></section>
+
+<footer class="band"><div class="wrap">
+  <div><b style="color:#fff">Team Black Panthers</b> · Muay Thai, Kickboxing, K-1 y MMA<br>Calle Ciudad Deportiva 2, 10 · Almendralejo · 639 51 74 36</div>
+  <div><a href="https://instagram.com/teamblackpanthers_" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/teamblackpantherExt/" target="_blank" rel="noopener">Facebook</a><br>© 2026 Team Black Panthers</div>
+</div></footer>
+
+<div class="mbar"><a class="btn line" style="color:#f1ede6" href="https://wa.me/34639517436" target="_blank" rel="noopener">WhatsApp</a><a class="btn blue" href="#reserva">Clase gratis</a></div>
+
+<script>{
+const D=[
+ {t:'Disciplina, confianza y respeto.',p:'Las artes marciales enseñan a tu hijo a controlar su energía, a respetar a los demás y a confiar en sí mismo. En grupos por edad y con entrenadores titulados que cuidan cada detalle.',b:'Primera semana gratis para mi hijo',w:0,
+  l:['Grupos adaptados a su edad y su nivel','Técnica, coordinación y forma física jugando','Aprende a defenderse y gana seguridad','Valores de equipo: esfuerzo, respeto y compañerismo']},
+ {t:'Ponte en forma sin tener que pelear.',p:'El entrenamiento de un luchador sin subir al ring: cardio, fuerza y técnica de golpeo. Quemas, descargas estrés y aprendes algo real desde el primer día.',b:'Quiero mi clase de prueba gratis',w:1,
+  l:['Empiezas de cero, a tu ritmo','Sparring solo si tú quieres y cuando estés listo','Saco, paos y técnica en cada clase','Clases colectivas o individuales']},
+ {t:'Entra en el equipo de competición.',p:'Muay Thai, Kickboxing, K-1 y MMA con el equipo que organiza la Black Panthers Fight Night. Preparación técnica y física para subir al ring.',b:'Quiero hablar con el entrenador',w:2,
+  l:['Preparación para Muay Thai, Kickboxing, K-1 y MMA','Sparring y planificación de combates','Opción de combatir en la Fight Night','Entrenamiento individual para competidores']}];
+const tabs=[...document.querySelectorAll('.tabs button')],pn=document.getElementById('pn');
+const show=i=>{const d=D[i];document.getElementById('pT').textContent=d.t;document.getElementById('pP').textContent=d.p;
+ const b=document.getElementById('pB');b.textContent=d.b;b.dataset.door=d.w;
+ document.getElementById('pL').innerHTML=d.l.map(x=>`<li><i>✓</i><span>${x}</span></li>`).join('');
+ tabs.forEach((t,j)=>t.setAttribute('aria-selected',j===i));pn.setAttribute('aria-labelledby','t'+i)};
+tabs.forEach((t,i)=>t.onclick=()=>show(i));
+document.querySelector('.tabs').addEventListener('keydown',e=>{const i=tabs.findIndex(t=>t.getAttribute('aria-selected')==='true');
+ if(e.key==='ArrowRight'){e.preventDefault();const n=(i+1)%3;show(n);tabs[n].focus()}if(e.key==='ArrowLeft'){e.preventDefault();const n=(i+2)%3;show(n);tabs[n].focus()}});
+show(0);
+document.querySelectorAll('[data-door]').forEach(a=>a.addEventListener('click',()=>{const w=document.getElementById('wh');w.selectedIndex=+a.dataset.door}));
+
+const F=[
+ ['¿Tengo que pelear?','No. Puedes entrenar toda la vida sin hacer un combate. El sparring es voluntario y solo cuando estés preparado.'],
+ ['¿A partir de qué edad pueden venir los niños?','Tenemos grupos para todas las edades. Escríbenos con la edad de tu hijo o hija y te decimos en qué grupo encaja.'],
+ ['¿Me voy a hacer daño?','Empiezas con técnica y trabajo con saco y paos. El contacto llega poco a poco y siempre supervisado por entrenadores titulados.'],
+ ['¿Qué necesito para la primera clase?','Ropa cómoda, agua y ganas. Para la clase de prueba te dejamos guantes y vendas.'],
+ ['¿Cuánto cuesta?','La clase de prueba es gratis. Después te contamos las cuotas por WhatsApp según el grupo y las clases que quieras.'],
+ ['¿Hay clases individuales?','Sí. Además de las clases colectivas, puedes entrenar de forma individual con el entrenador.']];
+document.getElementById('faq').innerHTML=F.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('');
+
+const f=document.getElementById('f');
+f.addEventListener('submit',e=>{e.preventDefault();const nm=f.querySelector('#nm').value.trim(),tf=f.querySelector('#tf').value.trim(),err=document.getElementById('err');
+ if(!nm||tf.replace(/\D/g,'').length<9){err.textContent='Escribe tu nombre y un teléfono válido.';return}err.textContent='';
+ const msg=`Hola, soy ${nm}. Quiero reservar una clase de prueba gratis en Team Black Panthers. ${f.querySelector('#wh').value}. Disciplina: ${f.querySelector('#ds').value}. Teléfono: ${tf}`;
+ document.getElementById('wa').href='https://wa.me/34639517436?text='+encodeURIComponent(msg);document.getElementById('ok').style.display='block'});
+
+const s=document.getElementById('bag'),still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+s.innerHTML=`<defs>
+<linearGradient id="lb" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1c1c22"/><stop offset=".38" stop-color="#3a3a46"/><stop offset=".6" stop-color="#25252d"/><stop offset="1" stop-color="#101014"/></linearGradient>
+<linearGradient id="bd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2424b8"/><stop offset=".45" stop-color="#4b4bff"/><stop offset="1" stop-color="#1a1a8a"/></linearGradient>
+<radialGradient id="sp" cx=".5" cy=".3" r=".7"><stop offset="0" stop-color="#3a3aff" stop-opacity=".35"/><stop offset="1" stop-color="#3a3aff" stop-opacity="0"/></radialGradient></defs>
+<rect width="420" height="560" fill="url(#sp)"/>
+<rect x="0" y="0" width="420" height="10" fill="#26262c"/>
+<ellipse cx="210" cy="544" rx="120" ry="12" fill="#000" opacity=".6"/>
+<g id="sw">
+${Array.from({length:6},(_,i)=>`<ellipse cx="210" cy="${22+i*16}" rx="6" ry="9" fill="none" stroke="#8a8a94" stroke-width="3"/>`).join('')}
+<path d="M210 112 L150 168 M210 112 L270 168 M210 112 L210 168" stroke="#8a8a94" stroke-width="3"/>
+<rect x="138" y="160" width="144" height="22" rx="6" fill="#26262c"/>
+<rect x="132" y="176" width="156" height="330" rx="40" fill="url(#lb)"/>
+<rect x="132" y="214" width="156" height="26" fill="url(#bd)"/>
+<rect x="132" y="446" width="156" height="26" fill="url(#bd)"/>
+<rect x="150" y="190" width="14" height="296" rx="7" fill="#ffffff" opacity=".07"/>
+<g stroke="#f1ede6" stroke-width="9" stroke-linecap="round" opacity=".92">
+<path d="M170 400 L206 282"/><path d="M200 410 L236 292"/><path d="M230 404 L262 300"/></g>
+<g stroke="#0b0b0d" stroke-width="3" stroke-linecap="round" opacity=".55">
+<path d="M172 398 L207 285"/><path d="M202 408 L237 295"/><path d="M232 402 L263 303"/></g>
+<text x="210" y="233" textLength="140" lengthAdjust="spacingAndGlyphs" text-anchor="middle" font-family="Big Shoulders Display,Impact,sans-serif" font-weight="900" font-size="17" fill="#f1ede6">TEAM BLACK PANTHERS</text>
+${still?'':'<animateTransform attributeName="transform" type="rotate" values="0 210 10;2.6 210 10;0 210 10;-2.6 210 10;0 210 10" dur="5s" repeatCount="indefinite"/>'}
+</g>`;
+}</script>
+</body>
+</html>
